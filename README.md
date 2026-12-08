@@ -1,4 +1,7 @@
 # DS4246 Monitor
+<!-- ressl-badges -->
+![Shell](https://img.shields.io/badge/Shell-89E051)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 A Bash script for monitoring NetApp DS4246 disk shelves (and compatible SES enclosures), disk SMART data, and system temperatures.
 
